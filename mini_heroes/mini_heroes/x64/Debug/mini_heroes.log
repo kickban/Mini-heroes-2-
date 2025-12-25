@@ -1,0 +1,2 @@
+﻿  main.cpp
+C:\Users\Nikita\Desktop\mini_heroes\mini_heroes\main.cpp(1,10): error C1083: Не удается открыть файл включение: SFML/Audio.hpp: No such file or directory,
